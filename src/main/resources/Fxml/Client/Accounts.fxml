@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Text?>
+<?import org.kordamp.ikonli.javafx.FontIcon?>
+
+<AnchorPane prefHeight="750.0" prefWidth="850.0" styleClass="accounts_view_container" stylesheets="@../../Styles/Accounts.css" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Controllers.Client.AccountsController">
+    <Text layoutX="18.0" layoutY="30.0" strokeType="OUTSIDE" strokeWidth="0.0" text="CONTA CORRENTE" AnchorPane.leftAnchor="14.0" AnchorPane.topAnchor="14.0" />
+    <VBox layoutX="31.0" layoutY="83.0" prefHeight="300.0" prefWidth="450.0" AnchorPane.leftAnchor="14.0" AnchorPane.topAnchor="40.0">
+        <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Numero Conta" />
+        <Label fx:id="ch_acc_num" text="3452 4950" />
+        <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Transacion limit" />
+        <Label fx:id="transaction_limit" text="10" />
+        <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Data Criada" />
+        <Label fx:id="ch_acc_date" text="27-05-2025" />
+        <Text strokeType="OUTSIDE" strokeWidth="0.0" text="balance:" />
+        <Label fx:id="ch_acc_bal" text="\$3.000" />
+    </VBox>
+    <Text layoutX="18.0" layoutY="433.0" strokeType="OUTSIDE" strokeWidth="0.0" text="CONTA POUPANCA" AnchorPane.leftAnchor="14.0" AnchorPane.topAnchor="365.0" />
+    <VBox layoutX="33.0" layoutY="411.0" prefHeight="300.0" prefWidth="450.0" AnchorPane.bottomAnchor="60.0" AnchorPane.leftAnchor="14.0">
+        <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Numero Conta" />
+        <Label fx:id="sv_acc_num" text="3452 4950" />
+        <Text strokeType="OUTSIDE" strokeWidth="0.0" text="withdrawal limit" />
+        <Label fx:id="withdrawal_limit" text="\$2000" />
+        <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Data Criada" />
+        <Label fx:id="sv_acc_date" text="27-05-2025" />
+        <Text strokeType="OUTSIDE" strokeWidth="0.0" text="balance:" />
+        <Label fx:id="sv_acc_bal" text="\$12.000" />
+    </VBox>
+    <Text layoutX="468.0" layoutY="56.0" strokeType="OUTSIDE" strokeWidth="0.0" text="move funds to savings account" AnchorPane.rightAnchor="164.0" />
+    <TextField fx:id="amount_to_sv" layoutX="502.0" layoutY="93.0" prefHeight="25.0" prefWidth="207.0" AnchorPane.rightAnchor="164.0" AnchorPane.topAnchor="72.0" />
+    <Button fx:id="trans_to_sv_btn" layoutX="555.0" layoutY="124.0" mnemonicParsing="false" prefHeight="25.0" prefWidth="212.0" text="Transfer" AnchorPane.rightAnchor="164.0" AnchorPane.topAnchor="123.0">
+      <graphic>
+         <FontIcon iconColor="WHITE" iconLiteral="mdi2a-arrow-down-bold" />
+      </graphic></Button>
+    <Text layoutX="484.0" layoutY="346.0" strokeType="OUTSIDE" strokeWidth="0.0" text="move funds to savings account" AnchorPane.rightAnchor="164.0" AnchorPane.topAnchor="364.0" />
+    <TextField fx:id="amount_to_ch" layoutX="487.0" layoutY="396.0" prefHeight="25.0" prefWidth="207.0" AnchorPane.rightAnchor="164.0" AnchorPane.topAnchor="392.0" />
+    <Button fx:id="trans_to_cv_btn" layoutX="486.0" layoutY="448.0" mnemonicParsing="false" prefHeight="25.0" prefWidth="289.0" text="Transfer" textFill="WHITE" AnchorPane.rightAnchor="164.0" AnchorPane.topAnchor="441.0">
+      <graphic>
+         <FontIcon iconColor="WHITE" iconLiteral="mdi2a-arrow-down-bold" rotate="180.0" />
+      </graphic></Button>
+</AnchorPane>

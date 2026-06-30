@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.CheckBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane prefHeight="700.0" prefWidth="850.0" styleClass="create_client_container" stylesheets="@../../Styles/CreateClient.css" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Controllers.Admin.CreateAdminController">
+    <Text layoutX="14.0" layoutY="27.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Criar um Admin" AnchorPane.leftAnchor="14.0" AnchorPane.topAnchor="14.0" />
+    <VBox fillWidth="false" layoutX="14.0" layoutY="31.0" prefHeight="700.0" prefWidth="600.0" AnchorPane.leftAnchor="14.0" AnchorPane.rightAnchor="236.0" AnchorPane.topAnchor="40.0">
+        <Text strokeType="OUTSIDE" strokeWidth="0.0" text="nome" />
+        <TextField fx:id="fNameAdmin_fld" />
+        <Text strokeType="OUTSIDE" strokeWidth="0.0" text="sobrenome" />
+        <TextField fx:id="lNameAdmin_fld" />
+        <Text strokeType="OUTSIDE" strokeWidth="0.0" text="cpf" />
+        <TextField fx:id="cpfAdmin_fld" />
+        <Text strokeType="OUTSIDE" strokeWidth="0.0" text="data-nascinento" />
+        <DatePicker fx:id="dataNascAdmin_datePicker" />
+        <Text strokeType="OUTSIDE" strokeWidth="0.0" text="telefone" />
+        <TextField fx:id="telefoneAdmin_fld" />
+        <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Senha" />
+        <TextField fx:id="passwordAdmin_fld" />
+        <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Admin ID" />
+        <CheckBox fx:id="adminID_box" mnemonicParsing="false" />
+        <Label fx:id="adminID_lbl" styleClass="payee_address_lbl" text="Label" />
+      <Button fx:id="create_admin_btn" mnemonicParsing="false" text="Criar ADMIN" />
+      <Label fx:id="errorAdmin_lbl" />
+    </VBox>
+</AnchorPane>
